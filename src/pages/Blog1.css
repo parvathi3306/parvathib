@@ -1,3 +1,5 @@
+/* --- Cybersecurity Ways Section --- */
+
 .cybersecurity-ways {
   padding: 2rem;
   max-width: 900px;
@@ -41,12 +43,21 @@
   color: var(--nav-link-hover);
 }
 
-
+/* --- Dark Theme Styles --- */
 
 body.dark-theme .cybersecurity-ways .way {
   background-color: #1c1c1c;
-  color: #e0e0e0;
   border-left-color: #4dabf7;
+}
+
+body.dark-theme .cybersecurity-ways .way,
+body.dark-theme .cybersecurity-ways .way h3,
+body.dark-theme .cybersecurity-ways .way p {
+  color: #e0e0e0;
+}
+
+body.dark-theme .cybersecurity-ways .way p {
+  color: #cccccc;
 }
 
 body.dark-theme .cybersecurity-ways .way:hover {
@@ -54,18 +65,7 @@ body.dark-theme .cybersecurity-ways .way:hover {
   box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
 }
 
-body.dark-theme .cybersecurity-ways .way h3 {
-  color: #e0e0e0;
-}
-
-body.dark-theme .cybersecurity-ways .way:hover h3 {
-  color: #82caff;
-}
-
-body.dark-theme .cybersecurity-ways .way p {
-  color: #cccccc;
-}
-
+body.dark-theme .cybersecurity-ways .way:hover h3,
 body.dark-theme .cybersecurity-ways .way:hover p {
   color: #82caff;
 }

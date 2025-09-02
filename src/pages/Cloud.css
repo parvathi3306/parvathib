@@ -1,7 +1,9 @@
+/* --- Hero Section --- */
+
 .hero {
   position: relative;
   width: 100%;
-  height: 100vh; /* Full screen height */
+  height: 100vh;
   overflow: hidden;
 }
 
@@ -11,7 +13,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Makes sure video covers full area */
+  object-fit: cover;
   z-index: -1;
 }
 
@@ -26,7 +28,7 @@
   color: white;
   text-align: center;
   padding: 0 20px;
-  background: rgba(0, 0, 0, 0.4); /* Dark overlay for better text visibility */
+  background: rgba(0, 0, 0, 0.4);
 }
 
 .hero-overlay h1 {
@@ -40,6 +42,7 @@
   font-size: 1.2rem;
   animation: fadeInRight 1s ease-out forwards;
 }
+
 .hero-buttons {
   display: flex;
   gap: 15px;
@@ -47,7 +50,8 @@
   flex-wrap: wrap;
 }
 
-/* Primary Button */
+/* --- Button Styles --- */
+
 .btn {
   padding: 12px 25px;
   font-size: 1rem;
@@ -57,65 +61,20 @@
   transition: 0.3s ease;
 }
 
-.btn-primary {
+.btn-primary,
+.btn-secondary {
   background-color: #0056ff;
   color: #fff;
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.btn-secondary:hover {
   background-color: rgba(255, 255, 255, 0.2);
   color: #0056ff;
 }
 
-/* Secondary Button */
-.btn-secondary {
-  
-  background-color: #0056ff;
-  color: #fff;
-}
+/* --- Cloud Section 2 --- */
 
-.btn-secondary:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-   color: #0056ff;
-}
-/* Mobile view */
-@media (max-width: 768px) {
-  .hero {
-    height: 60vh; /* Reduce height on mobile */
-  }
-
-  .hero-overlay {
-    padding: 0 15px; /* Equal left and right padding */
-  }
-
-  .hero-overlay h1 {
-    font-size: 0.8rem;
-  }
-
-  .hero-overlay p {
-    font-size: 0.8rem;
-  }
-
-  .hero-buttons {
-    flex-direction: column; /* Stack buttons vertically */
-    gap: 10px;
-  }
-
-  .btn {
-    width: 100%; /* Buttons stretch full width */
-    text-align: center;
-    padding: 10px 0;
-  }
-}
-
-
-
-
-
-
-
-
-/*section 2 cloud*/
 .cloud-section {
   padding: 80px 10%;
   background: linear-gradient(to right, #f9fbff, #eef3ff);
@@ -160,7 +119,6 @@
   margin-bottom: 12px;
   display: flex;
   align-items: center;
-
   gap: 8px;
   color: #333;
 }
@@ -178,7 +136,7 @@
 
 .cloud-btn:hover {
   background: #fdfdfd;
-  color:#0056ff;
+  color: #0056ff;
   transform: translateY(-2px);
 }
 
@@ -194,63 +152,8 @@
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* ✅ Mobile Responsive */
-@media (max-width: 768px) {
-  .cloud-container {
-    flex-direction: column;
-    text-align: center;
-  }
+/* --- Cloud Services Timeline Section 3 --- */
 
-  .cloud-content {
-    order: 2;
-  }
-
-  .cloud-image {
-    order: 1;
-  }
-}
-/* 🌙 Dark Theme for .cloud-section */
-[data-theme="dark"] .cloud-section {
-  background: linear-gradient(to right, #121212, #1e1e1e);
-}
-
-[data-theme="dark"] .cloud-content h2 {
-  color: #90caf9;
-}
-
-[data-theme="dark"] .cloud-content p {
-  color: #ccc;
-}
-
-[data-theme="dark"] .cloud-features li {
-  color: #bdbdbd;
-}
-
-[data-theme="dark"] .cloud-btn {
-  background: #64b5f6;
-  color: #121212;
-}
-
-[data-theme="dark"] .cloud-btn:hover {
-  background: #fdfdfd;
-  color: #0056ff;
-}
-
-[data-theme="dark"] .cloud-image img {
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
-}
-
-
-
-
-
-
-
-
-
-
-
-/*Section 3 cloud*/
 .cloud-services-timeline {
   padding: 5px 10%;
   background: #f9fbff;
@@ -267,6 +170,13 @@
 .timeline {
   flex: 1;
   position: relative;
+}
+
+h2,
+.cloud-subtitle {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .timeline h2 {
@@ -291,13 +201,20 @@
   animation: fadeSlide 0.6s forwards;
 }
 
-.timeline-item:nth-child(1) { animation-delay: 0.1s; }
-.timeline-item:nth-child(2) { animation-delay: 0.3s; }
-.timeline-item:nth-child(3) { animation-delay: 0.5s; }
-.timeline-item:nth-child(4) { animation-delay: 0.7s; }
+.timeline-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
 
-@keyframes fadeSlide {
-  to { opacity: 1; transform: translateX(0); }
+.timeline-item:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.timeline-item:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+.timeline-item:nth-child(4) {
+  animation-delay: 0.7s;
 }
 
 .timeline-icon {
@@ -317,7 +234,7 @@
 
 .timeline-item:hover .timeline-icon {
   transform: scale(1.2);
-  box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.2);
 }
 
 .timeline-content h3 {
@@ -343,98 +260,16 @@
   max-width: 100%;
   border-radius: 12px;
   max-height: min-content;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
   transition: transform 0.4s;
 }
 
 .timeline-image img:hover {
   transform: scale(1.05);
 }
-h2, 
-.cloud-subtitle {
-  text-align: center;      /* Center text horizontally */
-  margin-left: auto;       /* Optional: ensure auto margins */
-  margin-right: auto;      /* Optional: ensure auto margins */
-}
 
-/* ================= MOBILE RESPONSIVE ================= */
-@media (max-width: 900px) {
-  .cloud-timeline-container {
-    flex-direction: column;
-    text-align: center;
-    gap: 30px;
-  }
+/* --- Cloud Benefits Section 4 --- */
 
-  .timeline {
-    padding-left: 0;
-  }
-
-  .timeline-item {
-    padding-left: 0;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 30px;
-  }
-
-  .timeline-icon {
-    position: static;
-    margin-bottom: 10px;
-  }
-
-  .timeline-content {
-    text-align: center;
-  }
-
-  .timeline-image {
-    order: -1; /* Image appears above timeline on mobile */
-  }
-}
-/* 🌙 Dark Theme: Cloud Services Timeline */
-[data-theme="dark"] .cloud-services-timeline {
-  background: #121212;
-}
-
-[data-theme="dark"] .timeline h2 {
-  color: #90caf9;
-}
-
-[data-theme="dark"] .cloud-subtitle {
-  color: #ccc;
-}
-
-[data-theme="dark"] .timeline-item {
-  border-left: 2px solid #2c2c2c;
-}
-
-[data-theme="dark"] .timeline-icon {
-  background: #64b5f6;
-  color: #121212;
-  box-shadow: none;
-}
-
-[data-theme="dark"] .timeline-item:hover .timeline-icon {
-  box-shadow: 0px 6px 20px rgba(100, 181, 246, 0.3);
-}
-
-[data-theme="dark"] .timeline-content h3 {
-  color: #e0e0e0;
-}
-
-[data-theme="dark"] .timeline-content p {
-  color: #bdbdbd;
-}
-
-[data-theme="dark"] .timeline-image img {
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
-}
-
-
-
-
-
-
-
-/*section 4 cloud benefis*/
 .cloud-benefits {
   padding: 5px 10%;
   background: #fdfdfd;
@@ -472,7 +307,7 @@ h2,
 
 .benefit-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 .benefit-icon {
@@ -491,60 +326,7 @@ h2,
   font-size: 0.95rem;
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 768px) {
-  .benefits-grid {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .benefit-card {
-    max-width: 80%;
-    margin-bottom: 20px;
-  }
-}
-/* 🌙 Dark Theme: Cloud Benefits */
-[data-theme="dark"] .cloud-benefits {
-  background: #121212;
-  color: #e0e0e0;
-}
-
-[data-theme="dark"] .cloud-benefits-container h2 {
-  color: #90caf9;
-}
-
-[data-theme="dark"] .benefits-subtitle {
-  color: #ccc;
-}
-
-[data-theme="dark"] .benefit-card {
-  background: #1e1e1e;
-  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
-}
-
-[data-theme="dark"] .benefit-icon {
-  color: #64b5f6;
-}
-
-[data-theme="dark"] .benefit-card h3 {
-  color: #e0e0e0;
-}
-
-[data-theme="dark"] .benefit-card p {
-  color: #bdbdbd;
-}
-
-
-
-
-
-
-
-
-
-
-
-
+/* --- Cloud Services Section --- */
 
 #cloud-services {
   padding: 5px 20px;
@@ -600,7 +382,6 @@ h2,
 
 .card-content {
   padding: 20px;
-  
 }
 
 .card h2 {
@@ -615,45 +396,8 @@ h2,
   text-align: justify;
   line-height: 1.5;
 }
-/* 🌙 Dark Theme for Cloud Services */
-[data-theme="dark"] #cloud-services {
-  background: #121212;
-  color: #e0e0e0;
-}
 
-[data-theme="dark"] #cloud-services h1 {
-  color: #e0e0e0;
-}
-
-[data-theme="dark"] .card {
-  background: #1e1e1e;
-  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
-}
-
-[data-theme="dark"] .card h2 {
-  color: #90caf9;
-}
-
-[data-theme="dark"] .card-content p {
-  color: #ccc;
-}
-
-[data-theme="dark"] .card-image img {
-  filter: brightness(0.9);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
+/* --- Contact Section --- */
 
 .contact-section {
   position: relative;
@@ -711,38 +455,228 @@ h2,
   background: #000;
   color: #fff;
 }
-/* 🌙 Dark Theme Overrides */
+
+/* --- Animation Keyframes --- */
+
+@keyframes fadeInLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeSlide {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* --- Mobile Responsive --- */
+
+@media (max-width: 900px) {
+  .cloud-timeline-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .timeline {
+    padding-left: 0;
+  }
+  .timeline-item {
+    padding-left: 0;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  .timeline-icon {
+    position: static;
+    margin-bottom: 10px;
+  }
+  .timeline-content {
+    text-align: center;
+  }
+  .timeline-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 60vh;
+  }
+  .hero-overlay {
+    padding: 0 15px;
+  }
+  .hero-overlay h1 {
+    font-size: 0.8rem;
+  }
+  .hero-overlay p {
+    font-size: 0.8rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+  .cloud-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cloud-content {
+    order: 2;
+  }
+  .cloud-image {
+    order: 1;
+  }
+  .benefits-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .benefit-card {
+    max-width: 80%;
+    margin-bottom: 20px;
+  }
+}
+
+/* --- Dark Theme Overrides --- */
+
+[data-theme="dark"] .cloud-section {
+  background: linear-gradient(to right, #121212, #1e1e1e);
+}
+[data-theme="dark"] .cloud-content h2 {
+  color: #90caf9;
+}
+[data-theme="dark"] .cloud-content p {
+  color: #ccc;
+}
+[data-theme="dark"] .cloud-features li {
+  color: #bdbdbd;
+}
+[data-theme="dark"] .cloud-btn {
+  background: #64b5f6;
+  color: #121212;
+}
+[data-theme="dark"] .cloud-btn:hover {
+  background: #fdfdfd;
+  color: #0056ff;
+}
+[data-theme="dark"] .cloud-image img {
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+}
+[data-theme="dark"] .cloud-services-timeline {
+  background: #121212;
+}
+[data-theme="dark"] .timeline h2 {
+  color: #90caf9;
+}
+[data-theme="dark"] .cloud-subtitle {
+  color: #ccc;
+}
+[data-theme="dark"] .timeline-item {
+  border-left: 2px solid #2c2c2c;
+}
+[data-theme="dark"] .timeline-icon {
+  background: #64b5f6;
+  color: #121212;
+  box-shadow: none;
+}
+[data-theme="dark"] .timeline-item:hover .timeline-icon {
+  box-shadow: 0px 6px 20px rgba(100, 181, 246, 0.3);
+}
+[data-theme="dark"] .timeline-content h3 {
+  color: #e0e0e0;
+}
+[data-theme="dark"] .timeline-content p {
+  color: #bdbdbd;
+}
+[data-theme="dark"] .timeline-image img {
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+}
+[data-theme="dark"] .cloud-benefits {
+  background: #121212;
+  color: #e0e0e0;
+}
+[data-theme="dark"] .cloud-benefits-container h2 {
+  color: #90caf9;
+}
+[data-theme="dark"] .benefits-subtitle {
+  color: #ccc;
+}
+[data-theme="dark"] .benefit-card {
+  background: #1e1e1e;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+[data-theme="dark"] .benefit-icon {
+  color: #64b5f6;
+}
+[data-theme="dark"] .benefit-card h3 {
+  color: #e0e0e0;
+}
+[data-theme="dark"] .benefit-card p {
+  color: #bdbdbd;
+}
+[data-theme="dark"] #cloud-services {
+  background: #121212;
+  color: #e0e0e0;
+}
+[data-theme="dark"] #cloud-services h1 {
+  color: #e0e0e0;
+}
+[data-theme="dark"] .card {
+  background: #1e1e1e;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+[data-theme="dark"] .card h2 {
+  color: #90caf9;
+}
+[data-theme="dark"] .card-content p {
+  color: #ccc;
+}
+[data-theme="dark"] .card-image img {
+  filter: brightness(0.9);
+}
 [data-theme="dark"] .contact-section {
   background-color: #121212;
   color: #e0e0e0;
 }
-
 [data-theme="dark"] .background-img {
   filter: brightness(0.7);
 }
-
 [data-theme="dark"] .contact-content {
   background: #1e1e1e;
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.05);
 }
-
 [data-theme="dark"] .contact-content h2 {
   color: #90caf9;
 }
-
 [data-theme="dark"] .contact-content p {
   color: #ccc;
 }
-
 [data-theme="dark"] .cta-button {
   background-color: #64b5f6;
   color: #121212;
 }
-
 [data-theme="dark"] .cta-button:hover {
   background: #fdfdfd;
   color: #0056ff;
 }
-
-
-

@@ -1,7 +1,102 @@
+.section-container {
+  padding: 60px 10%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Common button styles */
+.btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  white-space: nowrap; /* Prevent text wrapping */
+}
+
+/* Primary button variant */
+.btn-primary {
+  background-color: #0056ff;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #0056ff;
+}
+
+/* Secondary button variant */
+.btn-secondary {
+  background-color: #0056ff;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #0056ff;
+}
+
+/* Common card styling */
+.card-item {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading styles */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* ================== Dark Theme Styles ================== */
+
+/* General dark theme overrides */
+[data-theme="dark"] body {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+[data-theme="dark"] .section-title {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .card-item {
+  background: #1e1e1e;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .card-item:hover {
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+}
+
+/* Universal transition for a smooth theme switch */
+[data-theme="dark"] *,
+[data-theme="dark"] *::before,
+[data-theme="dark"] *::after {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ================== Section-Specific Styles ================== */
+
+/* Hero Section */
 .hero {
   position: relative;
   width: 100%;
-  height: 100vh; /* Full screen height */
+  height: 100vh;
   overflow: hidden;
 }
 
@@ -11,7 +106,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Makes sure video covers full area */
+  object-fit: cover;
   z-index: -1;
 }
 
@@ -26,7 +121,7 @@
   color: white;
   text-align: center;
   padding: 0 20px;
-  background: rgba(0, 0, 0, 0.4); /* Dark overlay for better text visibility */
+  background: rgba(0, 0, 0, 0.4);
 }
 
 .hero-overlay h1 {
@@ -40,6 +135,7 @@
   font-size: 1.2rem;
   animation: fadeInRight 1s ease-out forwards;
 }
+
 .hero-buttons {
   display: flex;
   gap: 15px;
@@ -47,45 +143,14 @@
   flex-wrap: wrap;
 }
 
-/* Primary Button */
-.btn {
-  padding: 12px 25px;
-  font-size: 1rem;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.btn-primary {
-  background-color: #0056ff;
-  color: #fff;
-}
-
-.btn-primary:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  color: #0056ff;
-}
-
-/* Secondary Button */
-.btn-secondary {
-  
-  background-color: #0056ff;
-  color: #fff;
-}
-
-.btn-secondary:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-   color: #0056ff;
-}
-/* Mobile view */
+/* Mobile responsive for hero section */
 @media (max-width: 768px) {
   .hero {
-    height: 60vh; /* Reduce height on mobile */
+    height: 60vh;
   }
 
   .hero-overlay {
-    padding: 0 15px; /* Equal left and right padding */
+    padding: 0 15px;
   }
 
   .hero-overlay h1 {
@@ -97,22 +162,35 @@
   }
 
   .hero-buttons {
-    flex-direction: column; /* Stack buttons vertically */
+    flex-direction: column;
     gap: 10px;
   }
 
   .btn {
-    width: 100%; /* Buttons stretch full width */
+    width: 100%;
     text-align: center;
     padding: 10px 0;
   }
 }
 
+/* Dark theme for hero section */
+[data-theme="dark"] .hero-overlay {
+  background: rgba(0, 0, 0, 0.6);
+}
 
+[data-theme="dark"] .btn-primary,
+[data-theme="dark"] .btn-secondary {
+  background-color: #007bff;
+  color: #ffffff;
+}
 
+[data-theme="dark"] .btn-primary:hover,
+[data-theme="dark"] .btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #007bff;
+}
 
-
-/*section 2 explore services */
+/* Explore Services Section */
 .explore-services-section {
   padding: 3rem 1rem;
   max-width: 1200px;
@@ -120,23 +198,20 @@
   background-color: #fafafa;
 }
 
-/* Section heading */
 .explore-services-title {
   font-size: 2.2rem;
-  font-weight: 700;
   margin-bottom: 2rem;
-  text-align: center;
+  font-weight: 700;
   color: #222;
+  text-align: center;
 }
 
-/* Grid layout for service cards */
 .explore-services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
-/* Individual card */
 .explore-service-card {
   background: #fff;
   border-radius: 10px;
@@ -148,18 +223,15 @@
   justify-content: space-between;
 }
 
-/* Hover shadow animation */
 .explore-service-card:hover {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* Image wrapper (for cropping/zooming) */
 .image-wrapper {
   overflow: hidden;
   height: 220px;
 }
 
-/* Image styling */
 .image-wrapper img {
   width: 100%;
   height: 100%;
@@ -167,12 +239,10 @@
   transition: transform 0.4s ease-in-out;
 }
 
-/* Zoom effect on hover */
 .explore-service-card:hover .image-wrapper img {
   transform: scale(1.08);
 }
 
-/* Label text below the image */
 .explore-service-label {
   display: block;
   padding: 1rem;
@@ -186,50 +256,45 @@
   transition: color 0.3s ease;
 }
 
-/* Label hover effect */
 .explore-service-label:hover {
   color: #007bff;
 }
 
-/* Responsive: Stack columns on smaller screens */
+/* Mobile responsive for explore services */
 @media (max-width: 768px) {
   .explore-services-section {
     padding: 2rem 1rem;
   }
 
-  /* Header */
   .explore-services-title {
     font-size: 1.6rem;
     margin-bottom: 1.5rem;
   }
 
-  /* Grid: stack cards in single column */
   .explore-services-grid {
-    grid-template-columns: 1fr; /* 1 column */
+    grid-template-columns: 1fr;
     gap: 1rem;
   }
 
-  /* Cards */
   .explore-service-card {
     flex-direction: column;
   }
 
-  /* Image wrapper smaller height */
   .image-wrapper {
     height: 160px;
   }
 
-  /* Image zoom scale slightly smaller */
   .explore-service-card:hover .image-wrapper img {
     transform: scale(1.05);
   }
 
-  /* Label text */
   .explore-service-label {
     font-size: 0.9rem;
     padding: 0.75rem 1rem;
   }
 }
+
+/* Dark theme for explore services */
 [data-theme="dark"] .explore-services-section {
   background-color: #121212;
 }
@@ -254,47 +319,38 @@
 }
 
 [data-theme="dark"] .explore-service-label:hover {
-  color: #4dabf7; /* Light blue highlight on hover */
+  color: #4dabf7;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-/*section 2 our services*/
+/* Our Services Section */
 .features-section {
   display: flex;
-  align-items: stretch;  /* Make children same height */
-  gap: 40px;             /* Space between content and image */
+  align-items: stretch;
+  gap: 40px;
   padding: 50px 20px;
 }
 
 .features-content {
-  flex: 1;               /* Take equal available width */
+  flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center; /* Center vertically */
+  justify-content: center;
 }
 
 .features-image {
-  flex: 1;               /* Equal width for image */
-  max-width: 600px;      /* Optional max width */
+  flex: 1;
+  max-width: 600px;
 }
 
 .features-image img {
   width: 100%;
-  height: 100%;          /* Full height of container */
-  object-fit: cover;     /* Keep aspect ratio and cover */
+  height: 100%;
+  object-fit: cover;
   border-radius: 15px;
-  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
 }
+
+/* Mobile responsive for our services */
 @media (max-width: 768px) {
   .features-section {
     flex-direction: column;
@@ -310,21 +366,21 @@
   }
 
   .features-image img {
-    height: auto; /* Let image height adjust naturally */
+    height: auto;
     border-radius: 12px;
   }
 }
 
+/* Dark theme for features section */
+[data-theme="dark"] .features-section {
+  background-color: #1a1a1a;
+}
 
+[data-theme="dark"] .features-image img {
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+}
 
-
-
-
-
-
-
-/*section 3 process section */
-
+/* Process Section */
 .process-section {
   display: flex;
   justify-content: center;
@@ -335,7 +391,6 @@
   flex-wrap: nowrap;
 }
 
-/* Circle container - no rotation */
 .rotating-circle {
   position: relative;
   width: 400px;
@@ -345,7 +400,6 @@
   flex-shrink: 0;
 }
 
-/* Center label */
 .center-text {
   position: absolute;
   top: 50%;
@@ -357,7 +411,6 @@
   z-index: 2;
 }
 
-/* Step styling */
 .step {
   position: absolute;
   width: 160px;
@@ -371,7 +424,6 @@
   transform: translate(-50%, -50%);
 }
 
-/* === Step positions around the circle (static coordinates) === */
 .step1 {
   top: 20px;
   left: 200px;
@@ -393,14 +445,15 @@
   left: 55px;
 }
 
-/* Right side image */
 .process-image img {
-  max-height: 400px;  /* max height same as circle */
-  width: auto;        /* keep aspect ratio */
-  border-radius:20px;
-  display: block;     /* remove inline gaps */
-  object-fit: contain; /* make sure the entire image fits */
+  max-height: 400px;
+  width: auto;
+  border-radius: 20px;
+  display: block;
+  object-fit: contain;
 }
+
+/* Mobile responsive for process section */
 @media (max-width: 768px) {
   .process-section {
     flex-direction: column;
@@ -416,7 +469,6 @@
     margin-bottom: 20px;
   }
 
-  /* Adjust step sizes and positions relative to smaller circle */
   .step {
     width: 120px;
     font-size: 12px;
@@ -449,23 +501,24 @@
   }
 
   .process-image img {
-  max-height: 250px;
-  max-width: 150px; /* reduce width */
-  width: auto;
-  border-radius: 15px;
+    max-height: 250px;
+    max-width: 150px;
+    width: auto;
+    border-radius: 15px;
+  }
 }
 
-}
+/* Dark theme for process section */
 [data-theme="dark"] .process-section {
   background-color: #121212;
 }
 
 [data-theme="dark"] .rotating-circle {
-  border: 2px dashed #444; /* darker border */
+  border: 2px dashed #444;
 }
 
 [data-theme="dark"] .center-text {
-  color: #e0e0e0; /* light text */
+  color: #e0e0e0;
 }
 
 [data-theme="dark"] .step {
@@ -475,23 +528,10 @@
 }
 
 [data-theme="dark"] .process-image img {
-  border: 1px solid #333; /* optional subtle border for image contrast */
+  border: 1px solid #333;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*section 4 Section styling */
+/* Offerings Section */
 .offerings-section {
   padding: 10px 10%;
   background: #f9fafc;
@@ -505,14 +545,12 @@
   color: #222;
 }
 
-/* Grid Layout */
 .offerings-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
 }
 
-/* Card Styling */
 .offering-item {
   background: #ffffff;
   border-radius: 12px;
@@ -528,7 +566,6 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* Icon Styling */
 .offering-icon {
   font-size: 2.5rem;
   margin-bottom: 15px;
@@ -536,7 +573,6 @@
   animation: floatIcon 3s ease-in-out infinite;
 }
 
-/* Floating icon animation */
 @keyframes floatIcon {
   0%, 100% {
     transform: translateY(0px);
@@ -558,12 +594,16 @@
   line-height: 1.6;
   color: #666;
 }
+
+/* Mobile responsive for offerings section */
 @media (max-width: 768px) {
   .offerings-section h2 {
     font-size: 1.8rem;
     margin-bottom: 25px;
   }
 }
+
+/* Dark theme for offerings section */
 [data-theme="dark"] .offerings-section {
   background: #121212;
 }
@@ -582,23 +622,14 @@
 }
 
 [data-theme="dark"] .offering-title {
-  color: #4dabf7; /* lighter blue for dark theme */
+  color: #4dabf7;
 }
 
 [data-theme="dark"] .offering-desc {
   color: #cccccc;
 }
 
-
-
-
-
-
-
-
-
-
-/* section 5 zigzag*/
+/* Timeline Section */
 .timeline-section {
   padding: 60px 10%;
   background: #f9fbff;
@@ -629,20 +660,18 @@
   transform: translateY(30px);
 }
 
-/* Odd steps layout */
 .timeline-step:nth-child(odd) {
   flex-direction: row-reverse;
   text-align: right;
 }
 
-/* Icons with hover zoom */
 .timeline-step .icon {
   font-size: 2rem;
   color: #007bff;
   background: #e6f0ff;
   padding: 15px;
   border-radius: 50%;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   flex-shrink: 0;
   transition: transform 0.3s ease;
 }
@@ -651,7 +680,6 @@
   transform: scale(1.1);
 }
 
-/* Content box */
 .timeline-step .content {
   max-width: 500px;
 }
@@ -668,7 +696,6 @@
   line-height: 1.5;
 }
 
-/* Fade Animations */
 @keyframes fadeInRight {
   from {
     opacity: 0;
@@ -691,19 +718,18 @@
   }
 }
 
-/* Assign Animations */
-.timeline-step:nth-child(1), /* Discovery & Consultation */
-.timeline-step:nth-child(3), /* Implementation */
-.timeline-step:nth-child(5)  /* Support & Growth */
-{
+.timeline-step:nth-child(1),
+.timeline-step:nth-child(3),
+.timeline-step:nth-child(5) {
   animation: fadeInRight 1s forwards;
 }
 
-.timeline-step:nth-child(2), /* Strategy & Planning */
-.timeline-step:nth-child(4)  /* Optimization */
-{
+.timeline-step:nth-child(2),
+.timeline-step:nth-child(4) {
   animation: fadeInLeft 1s forwards;
 }
+
+/* Mobile responsive for timeline section */
 @media (max-width: 768px) {
   .timeline-title {
     font-size: 1.5rem;
@@ -711,6 +737,8 @@
     text-align: center;
   }
 }
+
+/* Dark theme for timeline section */
 [data-theme="dark"] .timeline-section {
   background: #121212;
 }
@@ -733,16 +761,7 @@
   color: #cccccc;
 }
 
-
-
-
-
-
-
-
-
-
-/* section 6 contact us */
+/* Contact Us Section */
 .contact-cta {
   padding: 60px 10%;
   background: #fff;
@@ -761,7 +780,7 @@
   width: 100%;
   max-width: 500px;
   border-radius: 15px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 .cta-content {
@@ -798,7 +817,7 @@
   color: #0056ff;
 }
 
-/* Responsive */
+/* Mobile responsive for contact section */
 @media (max-width: 768px) {
   .cta-container {
     flex-direction: column;
@@ -806,150 +825,25 @@
   }
 }
 
-
-
-/* ------------------------- DARK THEME ------------------------- */
-.dark-theme {
-  background-color: #121212;
-  color: #f0f0f0;
-}
-
-/* Text Overrides */
-.dark-theme h1,
-.dark-theme h2,
-.dark-theme h3,
-.dark-theme h4,
-.dark-theme h5,
-.dark-theme h6,
-.dark-theme p {
-  color: #f0f0f0;
-}
-
-/* Hero Section */
-.dark-theme .hero-overlay {
-  background: rgba(0, 0, 0, 0.6);
-}
-
-.dark-theme .btn-primary,
-.dark-theme .btn-secondary {
-  background-color: #007bff;
-  color: #ffffff;
-}
-
-.dark-theme .btn-primary:hover,
-.dark-theme .btn-secondary:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  color: #007bff;
-}
-
-/* Explore Services Section */
-.dark-theme .explore-services-section {
-  background-color: #1e1e1e;
-}
-
-.dark-theme .explore-service-card {
-  background: #2c2c2c;
-  box-shadow: 0 2px 12px rgba(255, 255, 255, 0.05);
-}
-
-.dark-theme .explore-service-label {
-  background-color: #2a2a2a;
-  color: #ddd;
-  border-top: 1px solid #333;
-}
-
-.dark-theme .explore-service-label:hover {
-  color: #66b2ff;
-}
-
-/* Features Section */
-.dark-theme .features-section {
+/* Dark theme for contact us */
+[data-theme="dark"] .contact-cta {
   background-color: #1a1a1a;
 }
 
-.dark-theme .features-image img {
-  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
-}
-
-/* Process Section */
-.dark-theme .process-section {
-  background-color: #181818;
-}
-
-.dark-theme .rotating-circle {
-  border-color: #555;
-}
-
-.dark-theme .step {
-  background-color: #2a2a2a;
-  color: #e0e0e0;
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
-}
-
-.dark-theme .center-text {
-  color: #f0f0f0;
-}
-
-/* Offerings Section */
-.dark-theme .offerings-section {
-  background-color: #1b1b1b;
-}
-
-.dark-theme .offering-item {
-  background-color: #262626;
-  color: #eaeaea;
-  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
-}
-
-.dark-theme .offering-title {
-  color: #66b2ff;
-}
-
-.dark-theme .offering-desc {
-  color: #ccc;
-}
-
-/* Timeline Section */
-.dark-theme .timeline-section {
-  background-color: #121212;
-}
-
-.dark-theme .timeline-step .icon {
-  background-color: #1e1e1e;
-  color: #66b2ff;
-  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
-}
-
-.dark-theme .timeline-step p {
-  color: #ccc;
-}
-
-/* Contact CTA */
-.dark-theme .contact-cta {
-  background-color: #1a1a1a;
-}
-
-.dark-theme .cta-title {
+[data-theme="dark"] .cta-title {
   color: #ffffff;
 }
 
-.dark-theme .cta-text {
+[data-theme="dark"] .cta-text {
   color: #cccccc;
 }
 
-.dark-theme .cta-btn {
+[data-theme="dark"] .cta-btn {
   background-color: #007bff;
   color: #fff;
 }
 
-.dark-theme .cta-btn:hover {
+[data-theme="dark"] .cta-btn:hover {
   background: #fff;
   color: #007bff;
-}
-
-/* Universal transition (optional) */
-.dark-theme *,
-.dark-theme *::before,
-.dark-theme *::after {
-  transition: background-color 0.3s ease, color 0.3s ease;
 }

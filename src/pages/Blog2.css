@@ -1,4 +1,5 @@
-/* Root Colors (you can place this in index.css or global styles) */
+/* --- Root Colors (you can place this in index.css or global styles) --- */
+
 :root {
   --background-color: #fdfdfd;
   --text-color: #000000;
@@ -12,6 +13,8 @@ html[data-theme='dark'] {
   --accent-color: #1e90ff;
   --card-bg: #1f1f1f;
 }
+
+/* --- Cloud Native Section --- */
 
 .cloud-native-section {
   padding: 3rem 1rem;
@@ -77,12 +80,14 @@ html[data-theme='dark'] {
   text-decoration: underline;
 }
 
-/* Animations */
+/* --- Animations --- */
+
 @keyframes fadeInUp {
   from {
     transform: translateY(40px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;
@@ -93,22 +98,20 @@ html[data-theme='dark'] {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
 }
 
-
-
-/* Dark Theme Overrides */
-body.dark-theme .cloud-native-section {
-  background-color: #121212;
-}
+/* --- Dark Theme Overrides --- */
 
 body.dark-theme .cloud-native-card {
-  background-color: #1f1f1f;
-  color: #fdfdfd;
   box-shadow: 0 6px 24px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .cloud-native-card:hover {
+  box-shadow: 0 12px 28px rgba(255, 255, 255, 0.2);
 }
 
 body.dark-theme .cloud-native-point:hover {
