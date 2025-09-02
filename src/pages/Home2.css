@@ -62,13 +62,13 @@
 }
 
 .btn-primary {
-  background-color: #0056ff;
+  background-color: #007bff; /* Consolidated primary blue */
   color: #fff;
 }
 
 .btn-primary:hover {
   background-color: rgba(255, 255, 255, 0.2);
-  color: #0056ff;
+  color: #0056ff; /* Kept original hover blue */
 }
 
 /* --- Trusted By Section 2 --- */
@@ -78,14 +78,14 @@
   justify-content: space-between;
   align-items: center;
   padding: 50px 60px;
-  background-color: #ffffff;
+  background-color: #ffffff; /* Consolidated light background */
 }
 
 .trusted-text {
   flex: 1;
   min-width: 300px;
   font-size: 1rem;
-  color: #000000;
+  color: #000000; /* Consolidated black */
   font-weight: 500;
 }
 
@@ -112,7 +112,7 @@
 
 .explore-section {
   padding: 0px 0px;
-  background-color: #fff;
+  background-color: #fff; /* Consolidated white background */
   text-align: center;
 }
 
@@ -120,7 +120,7 @@
   font-size: 2.2rem;
   margin-bottom: 40px;
   font-weight: 700;
-  color: #1b103e;
+  color: #1b103e; /* Consolidated dark heading color */
 }
 
 .explore-grid {
@@ -161,20 +161,20 @@
   display: inline-block;
   font-size: 1.2rem;
   font-weight: 500;
-  color: #1b103e;
+  color: #1b103e; /* Consolidated dark text color */
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .explore-link:hover {
-  color: #007bff;
+  color: #007bff; /* Consolidated primary blue */
 }
 
 /* --- Insights Section 4 --- */
 
 .insights-section {
   padding: 10px 20px;
-  background-color: #f7f9fc;
+  background-color: #f7f9fc; /* Consolidated light grey background */
   color: #000;
   text-align: center;
 }
@@ -183,13 +183,13 @@
   font-size: 2.4rem;
   font-weight: 700;
   text-transform: capitalize;
-  color: #000000;
+  color: #000000; /* Consolidated black */
   margin-bottom: 10px;
 }
 
 .insights-subtitle {
   font-size: 1.1rem;
-  color: #000000;
+  color: #000000; /* Consolidated black */
   margin-bottom: 50px;
 }
 
@@ -202,7 +202,7 @@
 }
 
 .insights-card {
-  background: #fff;
+  background: #fff; /* Consolidated white */
   border-radius: 12px;
   padding: 30px 25px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
@@ -211,7 +211,7 @@
 
 .insights-card:hover {
   transform: translateY(-6px);
-  background-color: #007bff;
+  background-color: #007bff; /* Consolidated primary blue */
   color: white;
 }
 
@@ -234,7 +234,7 @@
 .insights-card-text {
   font-size: 0.95rem;
   line-height: 1.5;
-  color: #555;
+  color: #555; /* Consolidated medium grey */
 }
 
 .insights-card:hover .insights-card-text,
@@ -245,7 +245,7 @@
 .insights-cta-button {
   display: inline-block;
   padding: 12px 30px;
-  background: #007bff;
+  background: #007bff; /* Consolidated primary blue */
   color: white;
   font-size: 1rem;
   border-radius: 6px;
@@ -254,8 +254,8 @@
 }
 
 .insights-cta-button:hover {
-  background: #ffffff;
-  color: #007bff;
+  background: #ffffff; /* Consolidated white */
+  color: #007bff; /* Consolidated primary blue */
 }
 
 /* --- Info Section 5 --- */
@@ -281,17 +281,17 @@
 }
 
 .left {
-  background-color: #007bff;
+  background-color: #007bff; /* Consolidated primary blue */
 }
 
 .center {
-  background-color: #f5f6f7;
-  color: #111;
+  background-color: #f5f6f7; /* Consolidated very light grey background */
+  color: #111; /* Consolidated dark grey */
   text-align: center;
 }
 
 .right {
-  background-color: #007bff;
+  background-color: #007bff; /* Consolidated primary blue */
 }
 
 .center .logo {
@@ -397,14 +397,14 @@
   font-size: 22px;
   font-weight: 500;
   margin-bottom: 20px;
-  color: blue;
+  color: #007bff; /* Consolidated primary blue */
 }
 
 .mission-content p {
   font-size: 17px;
   text-align: justify;
   line-height: 1.5;
-  color: #4f4f4f;
+  color: #4f4f4f; /* Consolidated medium grey */
   margin-bottom: 30px;
 }
 
@@ -448,7 +448,7 @@
 .vision-content {
   background: white;
   padding: 40px 60px;
-  box-shadow: 0 20px 60px rgb(0 0 0 / 0.1);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
   max-width: 500px;
   z-index: 2;
   position: relative;
@@ -468,14 +468,14 @@
   font-size: 22px;
   font-weight: 500;
   margin-bottom: 20px;
-  color: blue;
+  color: #007bff; /* Consolidated primary blue */
 }
 
 .vision-content p {
   font-size: 17px;
   text-align: justify;
   line-height: 1.3;
-  color: #4f4f4f;
+  color: #4f4f4f; /* Consolidated medium grey */
   margin-bottom: 30px;
 }
 
@@ -502,7 +502,7 @@
 
 .contact-cta {
   padding: 60px 10%;
-  background: #fff;
+  background: #fff; /* Consolidated white */
 }
 
 .cta-container {
@@ -529,19 +529,19 @@
   font-size: 2rem;
   font-weight: bold;
   margin-bottom: 20px;
-  color: #222;
+  color: #222; /* Consolidated dark grey */
 }
 
 .cta-text {
   font-size: 1rem;
-  color: #555;
+  color: #555; /* Consolidated medium grey */
   margin-bottom: 25px;
   line-height: 1.6;
 }
 
 .cta-btn {
-  background: #007bff;
-  color: #fff;
+  background: #007bff; /* Consolidated primary blue */
+  color: #fff; /* Consolidated white */
   padding: 12px 25px;
   border: none;
   border-radius: 8px;
@@ -551,8 +551,8 @@
 }
 
 .cta-btn:hover {
-  background: #ffffff;
-  color: #0056ff;
+  background: #ffffff; /* Consolidated white */
+  color: #0056ff; /* Kept original hover blue */
 }
 
 /* --- Animation Keyframes --- */
@@ -815,11 +815,11 @@
 /* --- Dark Theme Overrides --- */
 
 [data-theme="dark"] .trusted-section {
-  background-color: #121212;
+  background-color: #121212; /* Consolidated darkest background */
 }
 
 [data-theme="dark"] .trusted-section .trusted-text {
-  color: #e0e0e0;
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .trusted-section .trusted-logos-scroll img {
@@ -833,15 +833,15 @@
 }
 
 [data-theme="dark"] .explore-section {
-  background-color: #121212;
+  background-color: #121212; /* Consolidated darkest background */
 }
 
 [data-theme="dark"] .explore-title {
-  color: #e0e0e0;
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .explore-card {
-  color: #e0e0e0;
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .image-container img {
@@ -855,47 +855,47 @@
 }
 
 [data-theme="dark"] .explore-link {
-  color: #bbbbbb;
+  color: #bbbbbb; /* Consolidated light grey */
 }
 
 [data-theme="dark"] .explore-link:hover {
-  color: #007bff;
+  color: #007bff; /* Consolidated primary blue */
 }
 
 [data-theme="dark"] .insights-section {
-  background-color: #121212;
-  color: #e0e0e0;
+  background-color: #121212; /* Consolidated darkest background */
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .insights-title {
-  color: #f0f0f0;
+  color: #f0f0f0; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .insights-subtitle {
-  color: #cccccc;
+  color: #cccccc; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .insights-card {
-  background: #1e1e1e;
+  background: #1e1e1e; /* Consolidated dark card background */
   box-shadow: 0 4px 12px rgba(255 255 255 / 0.05);
-  color: #ccc;
+  color: #ccc; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .insights-card:hover {
-  background-color: #0056ff;
+  background-color: #0056ff; /* Kept original hover blue */
   color: #fff;
 }
 
 [data-theme="dark"] .insights-icon {
-  color: #bbbbbb;
+  color: #bbbbbb; /* Consolidated light grey */
 }
 
 [data-theme="dark"] .insights-card-title {
-  color: #ddd;
+  color: #ddd; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .insights-card-text {
-  color: #aaa;
+  color: #aaa; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .insights-card:hover .insights-card-text,
@@ -904,39 +904,39 @@
 }
 
 [data-theme="dark"] .insights-cta-button {
-  background: #0056ff;
+  background: #0056ff; /* Consolidated blue */
   color: #fff;
 }
 
 [data-theme="dark"] .insights-cta-button:hover {
   background: #ffffff;
-  color: #0056ff;
+  color: #0056ff; /* Consolidated blue */
 }
 
 [data-theme="dark"] .info-section {
-  background-color: #121212;
-  color: #e0e0e0;
+  background-color: #121212; /* Consolidated darkest background */
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .info-box {
   box-shadow: 0 4px 12px rgba(255 255 255 / 0.1);
-  color: #ddd;
-  background-color: #1e1e1e;
+  color: #ddd; /* Consolidated light text */
+  background-color: #1e1e1e; /* Consolidated dark card background */
 }
 
 [data-theme="dark"] .info-box.left {
-  background-color: #0056b3;
-  color: #e0e0e0;
+  background-color: #0056b3; /* Consolidated a dark blue for contrast */
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .info-box.center {
-  background-color: #2a2a2a;
-  color: #ccc;
+  background-color: #2a2a2a; /* Consolidated dark grey */
+  color: #ccc; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .info-box.right {
-  background-color: #007b8a;
-  color: #e0e0e0;
+  background-color: #007b8a; /* Consolidated a teal blue for contrast */
+  color: #e0e0e0; /* Consolidated light text */
 }
 
 [data-theme="dark"] .center .logo {
@@ -944,11 +944,11 @@
 }
 
 [data-theme="dark"] .link {
-  color: #80bdff;
+  color: #80bdff; /* Consolidated light blue link color */
 }
 
 [data-theme="dark"] .link:hover {
-  color: #cce5ff;
+  color: #cce5ff; /* Consolidated lighter blue on hover */
 }
 
 [data-theme="dark"] .price-change {
@@ -956,28 +956,28 @@
 }
 
 [data-theme="dark"] .section-heading {
-  color: #eee;
+  color: #eee; /* Consolidated light text */
 }
 
 [data-theme="dark"] .contact-cta {
-  background: #121212;
-  color: #eee;
+  background: #121212; /* Consolidated darkest background */
+  color: #eee; /* Consolidated light text */
 }
 
 [data-theme="dark"] .cta-title {
-  color: #bbdefb;
+  color: #bbdefb; /* Consolidated light blue title */
 }
 
 [data-theme="dark"] .cta-text {
-  color: #90a4ae;
+  color: #90a4ae; /* Consolidated light grey text */
 }
 
 [data-theme="dark"] .cta-btn {
-  background: #0056ff;
+  background: #0056ff; /* Consolidated blue */
   color: #fff;
 }
 
 [data-theme="dark"] .cta-btn:hover {
   background: #fff;
-  color: #0056ff;
+  color: #0056ff; /* Consolidated blue */
 }
